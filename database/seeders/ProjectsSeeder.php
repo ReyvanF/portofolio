@@ -30,6 +30,11 @@ class ProjectsSeeder extends Seeder
                 'title' => 'Website Fate Manip Wiki (WIP)',
                 'description' => 'Website wiki untuk server minecraft bernama Fate Manip dengan fitur pencarian, kategori, dan database MySQL.',
                 'created_at' => now(),
+            ],
+            [
+                'title' => 'Website Ocean Resto',
+                'description' => 'Sebuah website restoran yang memiliki tampilan mewah serta enak dipandang, memiliki banyak fitur seperti reservasi, order food, manajemen restoran melalui dashboard. oceanresto.my.id',
+                'created_at' => now(),
             ]
         ]);
     }
